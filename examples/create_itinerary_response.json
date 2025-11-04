@@ -1,0 +1,219 @@
+{
+    "id": "cf709c3a-3915-4eb4-a1d9-c419e2114c83",
+    "user_id": "6489230c-ae63-45a4-9dd4-a4f8d50bdcf3",
+    "title": "India's Golden Triangle Discovery",
+    "start_date": "2026-02-10T00:00:00Z",
+    "end_date": "2026-02-16T00:00:00Z",
+    "hotels": {
+        "22f9f9d0-1ad6-446f-b6a6-568432c7afbd": {
+            "id": "22f9f9d0-1ad6-446f-b6a6-568432c7afbd",
+            "name": "Rambagh Palace",
+            "city": "Jaipur",
+            "check_in": "2026-02-14T15:00:00Z",
+            "check_out": "2026-02-16T11:00:00Z",
+            "nights": 2
+        },
+        "2ad44748-6658-4dba-835b-bbf9d3216042": {
+            "id": "2ad44748-6658-4dba-835b-bbf9d3216042",
+            "name": "The Imperial",
+            "city": "New Delhi",
+            "check_in": "2026-02-10T14:00:00Z",
+            "check_out": "2026-02-12T11:00:00Z",
+            "nights": 2
+        },
+        "93f0a7ca-5a10-4a1c-8408-177eda9bc611": {
+            "id": "93f0a7ca-5a10-4a1c-8408-177eda9bc611",
+            "name": "The Oberoi Amarvilas",
+            "city": "Agra",
+            "check_in": "2026-02-12T14:00:00Z",
+            "check_out": "2026-02-14T11:00:00Z",
+            "nights": 2
+        }
+    },
+    "flights": {
+        "f8b64a68-6bde-4c6e-bc0b-7b43c1b56c67": {
+            "id": "f8b64a68-6bde-4c6e-bc0b-7b43c1b56c67",
+            "airline": "Vistara",
+            "from": "BOM",
+            "to": "DEL",
+            "flight_no": "UK850",
+            "departure": "2026-02-10T09:15:00Z",
+            "arrival": "2026-02-10T11:20:00Z"
+        }
+    },
+    "activities": {
+        "00d24c3b-abcb-494f-8417-59d44f6e952a": {
+            "id": "00d24c3b-abcb-494f-8417-59d44f6e952a",
+            "day": 2,
+            "time_of_day": "morning",
+            "title": "Explore Old Delhi: Jama Masjid & Rickshaw Ride",
+            "location": "Chandni Chowk, Delhi"
+        },
+        "234cd753-a7f0-4a68-99f6-0d98d82a2fef": {
+            "id": "234cd753-a7f0-4a68-99f6-0d98d82a2fef",
+            "day": 5,
+            "time_of_day": "afternoon",
+            "title": "Check-in to Jaipur Hotel & Relax",
+            "location": "Jaipur"
+        },
+        "2ac1eab8-de68-4433-a0fd-927ad2dae343": {
+            "id": "2ac1eab8-de68-4433-a0fd-927ad2dae343",
+            "day": 3,
+            "time_of_day": "afternoon",
+            "title": "Explore Agra Fort",
+            "location": "Agra"
+        },
+        "2fd79125-05ec-4126-a82d-8f02d7bcd374": {
+            "id": "2fd79125-05ec-4126-a82d-8f02d7bcd374",
+            "day": 7,
+            "time_of_day": "morning",
+            "title": "Drive back to Delhi for Departure",
+            "location": "Delhi"
+        },
+        "37efbaf2-9947-4369-99d6-692c52f8d79e": {
+            "id": "37efbaf2-9947-4369-99d6-692c52f8d79e",
+            "day": 4,
+            "time_of_day": "afternoon",
+            "title": "Visit a Marble Inlay Workshop",
+            "location": "Agra"
+        },
+        "3f3730b7-edb7-4192-9594-4248e0945f09": {
+            "id": "3f3730b7-edb7-4192-9594-4248e0945f09",
+            "day": 1,
+            "time_of_day": "evening",
+            "title": "Visit India Gate and President's House",
+            "location": "New Delhi"
+        },
+        "53761b07-a5fb-4b84-b5fa-8a502fd8cf2e": {
+            "id": "53761b07-a5fb-4b84-b5fa-8a502fd8cf2e",
+            "day": 4,
+            "time_of_day": "morning",
+            "title": "Sunrise visit to the Taj Mahal",
+            "location": "Agra"
+        },
+        "91772490-946e-4524-8021-2eeaca6c20fd": {
+            "id": "91772490-946e-4524-8021-2eeaca6c20fd",
+            "day": 6,
+            "time_of_day": "afternoon",
+            "title": "Explore City Palace & Jantar Mantar",
+            "location": "Jaipur"
+        },
+        "adb932e3-3b7f-456d-8824-8882d8f350be": {
+            "id": "adb932e3-3b7f-456d-8824-8882d8f350be",
+            "day": 5,
+            "time_of_day": "morning",
+            "title": "Drive to Jaipur, visit Fatehpur Sikri en route",
+            "location": "Fatehpur Sikri"
+        },
+        "ae80f74c-0815-433b-8cb1-793a128cdb9f": {
+            "id": "ae80f74c-0815-433b-8cb1-793a128cdb9f",
+            "day": 3,
+            "time_of_day": "evening",
+            "title": "Sunset View of Taj Mahal from Mehtab Bagh",
+            "location": "Agra"
+        },
+        "b2268421-32a3-43f9-9259-e6e13eb9bfdc": {
+            "id": "b2268421-32a3-43f9-9259-e6e13eb9bfdc",
+            "day": 6,
+            "time_of_day": "evening",
+            "title": "Photo stop at Hawa Mahal and shopping",
+            "location": "Jaipur"
+        },
+        "ef56f598-6e0e-4058-83dd-3fe5e87fea6d": {
+            "id": "ef56f598-6e0e-4058-83dd-3fe5e87fea6d",
+            "day": 2,
+            "time_of_day": "afternoon",
+            "title": "Visit Humayun's Tomb and Qutub Minar",
+            "location": "New Delhi"
+        },
+        "f1e58bd7-d34e-4eb1-9481-41fd7889286b": {
+            "id": "f1e58bd7-d34e-4eb1-9481-41fd7889286b",
+            "day": 1,
+            "time_of_day": "afternoon",
+            "title": "Arrival & Hotel Check-in",
+            "location": "New Delhi"
+        },
+        "fb7273cc-0744-4ea3-8b1d-e8f4a9692b7b": {
+            "id": "fb7273cc-0744-4ea3-8b1d-e8f4a9692b7b",
+            "day": 3,
+            "time_of_day": "morning",
+            "title": "Drive to Agra & Hotel Check-in",
+            "location": "Agra"
+        },
+        "fda13b77-a210-47eb-b1da-1d158ac21885": {
+            "id": "fda13b77-a210-47eb-b1da-1d158ac21885",
+            "day": 6,
+            "time_of_day": "morning",
+            "title": "Visit Amber Fort with Elephant Ride",
+            "location": "Jaipur"
+        }
+    },
+    "transfers": {
+        "7e18d900-a5be-4e89-807a-83f2e487e8d5": {
+            "id": "7e18d900-a5be-4e89-807a-83f2e487e8d5",
+            "pickup": "Rambagh Palace",
+            "drop": "DEL Airport",
+            "mode": "Private AC Car",
+            "timing": "2026-02-16T12:00:00Z"
+        },
+        "9aec2fbf-d0c9-4810-be3d-da24a6e81e47": {
+            "id": "9aec2fbf-d0c9-4810-be3d-da24a6e81e47",
+            "pickup": "DEL Airport",
+            "drop": "The Imperial Hotel",
+            "mode": "Private AC Car",
+            "timing": "2026-02-10T12:00:00Z"
+        },
+        "a59b2638-5d72-4d52-bd0a-3e64da849db2": {
+            "id": "a59b2638-5d72-4d52-bd0a-3e64da849db2",
+            "pickup": "The Imperial Hotel",
+            "drop": "The Oberoi Amarvilas",
+            "mode": "Private AC Car",
+            "timing": "2026-02-12T11:00:00Z"
+        },
+        "ad955b7b-19b1-4bf0-8778-75d52f6ec5ec": {
+            "id": "ad955b7b-19b1-4bf0-8778-75d52f6ec5ec",
+            "pickup": "The Oberoi Amarvilas",
+            "drop": "Rambagh Palace",
+            "mode": "Private AC Car",
+            "timing": "2026-02-14T11:00:00Z"
+        }
+    },
+    "payments": {
+        "00496208-f57d-4ff9-8e8a-83a1947cd844": {
+            "id": "00496208-f57d-4ff9-8e8a-83a1947cd844",
+            "amount": 25000,
+            "due_date": "2026-01-10T00:00:00Z",
+            "status": "paid"
+        },
+        "03d3c05b-579d-45fa-a69e-bc59086d7579": {
+            "id": "03d3c05b-579d-45fa-a69e-bc59086d7579",
+            "amount": 20000,
+            "due_date": "2026-02-05T00:00:00Z",
+            "status": "pending"
+        },
+        "d7dd80ef-5e92-4b42-9d54-07e656a51b8a": {
+            "id": "d7dd80ef-5e92-4b42-9d54-07e656a51b8a",
+            "amount": 30000,
+            "due_date": "2026-01-25T00:00:00Z",
+            "status": "pending"
+        }
+    },
+    "inclusions": [
+        "Accommodation in 5-star hotels",
+        "Daily buffet breakfast at hotels",
+        "All transfers and sightseeing by a private AC vehicle",
+        "Professional English-speaking tour guide",
+        "Monument entrance fees",
+        "Elephant ride at Amber Fort",
+        "All applicable taxes"
+    ],
+    "exclusions": [
+        "International or domestic airfare (unless specified)",
+        "Lunches and Dinners",
+        "Camera fees at monuments",
+        "Personal expenses like laundry, tips, and drinks",
+        "Any services not mentioned in the inclusions list"
+    ],
+    "created_at": "2025-10-18T11:03:24.2888341+05:30",
+    "updated_at": "2025-10-18T11:03:24.2888341+05:30"
+}

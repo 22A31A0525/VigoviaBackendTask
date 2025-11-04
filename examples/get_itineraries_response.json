@@ -1,0 +1,73 @@
+[
+  {
+    "id": "e2c1ddea-bf83-47e2-b3ca-c1e1a5e56072",
+    "user_id": "6489230c-ae63-45a4-9dd4-a4f8d50bdcf3",
+    "title": "Goa Adventure Trip",
+    "start_date": "2025-12-01T00:00:00Z",
+    "end_date": "2025-12-05T00:00:00Z",
+    "hotels": {
+      "hid-uuid-1": {
+        "id": "hid-uuid-1",
+        "name": "Ocean View Resort",
+        "city": "Goa",
+        "check_in": "2025-12-01T14:00:00Z",
+        "check_out": "2025-12-05T10:00:00Z",
+        "nights": 4
+      }
+    },
+    "flights": {
+      "fid-uuid-1": {
+        "id": "fid-uuid-1",
+        "airline": "IndGo",
+        "from": "BLR",
+        "to": "GOI",
+        "flight_no": "6E122",
+        "departure": "2025-12-01T08:00:00Z",
+        "arrival": "2025-12-01T10:00:00Z"
+      }
+    },
+    "activities": {
+      "aid-uuid-1": {
+        "id": "aid-uuid-1",
+        "day": 1,
+        "time_of_day": "morning",
+        "title": "Arrival",
+        "location": "Goa Airport"
+      },
+      "aid-uuid-2": {
+        "id": "aid-uuid-2",
+        "day": 2,
+        "time_of_day": "evening",
+        "title": "Dinner on Beach",
+        "location": "Baga Beach"
+      }
+    },
+    "transfers": {
+      "tid-uuid-1": {
+        "id": "tid-uuid-1",
+        "pickup": "Goa Airport",
+        "drop": "Hotel",
+        "mode": "Cab",
+        "timing": "2025-12-01T10:30:00Z"
+      }
+    },
+    "payments": {
+      "pid-uuid-1": {
+        "id": "pid-uuid-1",
+        "amount": 5000,
+        "due_date": "2025-11-20T00:00:00Z",
+        "status": "pending"
+      },
+      "pid-uuid-2": {
+        "id": "pid-uuid-2",
+        "amount": 5000,
+        "due_date": "2025-12-01T00:00:00Z",
+        "status": "pending"
+      }
+    },
+    "inclusions": ["Breakfast Included", "Airport Pickup", "Local Sightseeing"],
+    "exclusions": ["Lunch & Dinner", "Personal Expenses"],
+    "created_at": "2025-01-17T21:37:50Z",
+    "updated_at": "2025-01-17T21:37:50Z"
+  }
+]
